@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Our Homepage Project</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f8ff;
+            text-align: center;
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            background-color: #4a90e2;
+            color: white;
+            padding: 20px;
+        }
+
+        .card {
+            background: white;
+            width: 300px;
+            margin: 20px auto;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+        }
+
+        img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+        }
+
+        h2 {
+            color: #4a90e2;
+        }
+
+        ul {
+            text-align: left;
+        }
+
+        a {
+            color: #4a90e2;
+            text-decoration: none;
+            font-weight: bold;
+        }
+
+        footer {
+            background-color: #4a90e2;
+            color: white;
+            padding: 10px;
+            margin-top: 20px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Welcome to Our Website!</h1>
+    <p>Created by Sofi anaf  & Zenovia</p>
+</header>
+
+<div class="card">
+
+    <img src="https://via.placeholder.com/140" alt="Profile Picture">
+
+    <h2>Sofi anaf</h2>
+
+    <p>
+        Hi! I enjoy music, gaming, movies, traveling, and technology.
+    </p>
+
+    <h3>What I Want to Learn</h3>
+
+    <p>
+        I want to learn more about HTML, CSS, and web design.
+    </p>
+
+</div>
+
+<div class="card">
+
+    <img src="https://via.placeholder.com/140" alt="Zenovia Picture">
+
+    <h2>Zenovia</h2>
+
+    <p>
+        Zenovia enjoys fashion, music, art, and coding websites.
+    </p>
+
+    <h3>What I Want to Learn</h3>
+
+    <p>
+        I want to learn how to make colorful and interactive websites.
+    </p>
+
+</div>
+
+<footer>
+    <p>Web Design Class Project</p>
+</footer>
+
+</body>
+</html>
